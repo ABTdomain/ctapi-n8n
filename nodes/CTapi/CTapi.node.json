@@ -1,0 +1,21 @@
+{
+	"node": "n8n-nodes-ctapi.cTapi",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Data & Storage", "Development"],
+	"alias": [
+		"certificate",
+		"certificate transparency",
+		"ct logs",
+		"tls",
+		"ssl",
+		"https",
+		"expiry",
+		"fingerprint",
+		"issuer"
+	],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://ctapi.io/docs" }],
+		"primaryDocumentation": [{ "url": "https://ctapi.io/docs" }]
+	}
+}
