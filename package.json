@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-ctapi",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Look up live TLS certificates in n8n: by hostname or SHA-256 fingerprint, from the Certificate Transparency record, with the CTapi.io API.",
 	"license": "MIT",
 	"homepage": "https://ctapi.io",
